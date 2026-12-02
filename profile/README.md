@@ -1,4 +1,4 @@
-# Seguretat del Software
+# Programació - Informàtica I
 
 ![Logo UIB](./img/logo-uib.png)
 
@@ -10,11 +10,11 @@
 
 ## ℹ️ Descripció
 
-Aquest espai recull els materials docents, pràctiques i recursos de l'assignatura **Seguretat del Software** del grau d'Enginyeria Telemàtica (UIB).
+Aquest espai recull els materials docents, pràctiques i recursos de l'assignatura **Programació - Informàtica I** del grau d'Enginyeria Telemàtica (UIB).
 
 ## 📚 Apunts de l'assignatura
 
-La darrera versió està disponible a: [https://uib-software-security.github.io/book/](https://uib-software-security.github.io/book/).
+La darrera versió està disponible a: [https://uib-programacio.github.io/book/](https://uib-programacio.github.io/book/).
 
 ## Contacte i suport
 
